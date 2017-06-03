@@ -6,4 +6,5 @@ It is in early stage, but you can use it thought!
 #### [How to start](https://github.com/Jummit/Lime-GameEngine/wiki/How-to-start)
 
 ### Functions
-### [Sprites](https://github.com/Jummit/Lime-GameEngine/wiki/Sprites)
+#### [Sprites](https://github.com/Jummit/Lime-GameEngine/wiki/Sprites)
+#### [Tilemaps and tileset](https://github.com/Jummit/Lime-GameEngine/wiki/Tiles-and-Tilesets)
