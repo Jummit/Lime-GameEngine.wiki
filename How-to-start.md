@@ -3,9 +3,11 @@
 You will need the engine file, its on pastebin here: 
 ***
 5SSWtBTz
+***
 To run you're games you need the game loader, which is on pastebin here: 
 ***
 m84mxdx5
+***
 ## 2. Creating the game file and start programming
 Create a new file, which has the name of you're game if you like. Insert these functions:
 `
